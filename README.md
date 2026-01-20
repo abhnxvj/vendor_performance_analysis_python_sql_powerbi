@@ -132,4 +132,4 @@ vendor-performance-analysis/
 **Abhinav Jain**  
 Aspiring Product & Business Analyst
 📧 Email: abhinavjain0413@gmail.com
-🔗 [LinkedIn](www.linkedin.com/in/abhinavjain0413)  
+🔗 [LinkedIn](https://www.linkedin.com/in/abhinavjain0413/)  
