@@ -15,7 +15,6 @@ _Analyzing vendor efficiency and profitability to support strategic purchasing a
 - <a href="#exploratory-data-analysis-eda">Exploratory Data Analysis (EDA)</a>
 - <a href="#research-questions--key-findings">Research Questions & Key Findings</a>
 - <a href="#dashboard">Dashboard</a>
-- <a href="#how-to-run-this-project">How to Run This Project</a>
 - <a href="#final-recommendations">Final Recommendations</a>
 - <a href="#author--contact">Author & Contact</a>
 
@@ -37,7 +36,7 @@ Effective inventory and sales management are critical in the retail sector. This
 ---
 <h2><a class="anchor" id="dataset"></a>Dataset</h2>
 
-- Multiple CSV files located in `/data/` folder (sales, vendors, inventory)
+- Multiple CSV files (sales, vendors, inventory), loaded into Databricks. The raw data is not included in this repo because of its size
 - Summary table created from ingested data and used for analysis
 
 ---
@@ -54,18 +53,15 @@ Effective inventory and sales management are critical in the retail sector. This
 <h2><a class="anchor" id="project-structure"></a>Project Structure</h2>
 
 ```
-vendor-performance-analysis/
+vendor_performance_analysis_python_sql_powerbi/
 │
 ├── README.md
-├── .gitignore
-├── requirements.txt
-├── Vendor Performance Report.pdf
 │
-├── notebooks/                  # DataBricks notebooks
-│   ├── vendor_performance_analysis.ipynb
+├── notebook/                   # Databricks notebook (PySpark)
+│   └── vendor_performance_analysis.ipynb
 │
-├── dashboard/                  # Power BI dashboard file
-│   └── vendor_performance_dashboard.pbix
+└── images/
+    └── dashboard.png           # Power BI dashboard screenshot
 ```
 
 ---
